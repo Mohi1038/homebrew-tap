@@ -1,6 +1,6 @@
 cask "bridge" do
-  version "0.2.2"
-  sha256 "915a47bbeb1166b31a4f066928026b8ccaa1d1e4b333875e86d7c0a4f3e75295"
+  version "0.2.3"
+  sha256 "0d5de113a778d3547ae40d657ce5fb2aa0af073ef8b4b6c7ccfca480d736ceda"
 
   url "https://github.com/Mohi1038/bridge/releases/download/v#{version}/Bridge-v#{version}-macos-universal.zip"
   name "Bridge"
