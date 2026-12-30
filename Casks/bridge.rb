@@ -14,7 +14,7 @@ cask "bridge" do
   end
 
   zap trash: [
-    "~/Library/Application Support/Bridge",
+    "~/.bridge",
     "~/Library/LaunchAgents/dev.bridge.app.plist",
   ]
 end
