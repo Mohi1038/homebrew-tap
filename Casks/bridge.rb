@@ -4,8 +4,10 @@ cask "bridge" do
 
   url "https://github.com/Mohi1038/bridge/releases/download/v#{version}/Bridge-v#{version}-macos-universal.zip"
   name "Bridge"
-  desc "Local-first device layer for Mac/PC and Android with mTLS 1.3, OCR inbox, and relay"
+  desc "Local-first file transfer, OCR inbox, clipboard sync, and mTLS 1.3 relay"
   homepage "https://github.com/Mohi1038/bridge"
+
+  depends_on :macos
 
   app "Bridge.app"
 
